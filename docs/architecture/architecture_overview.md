@@ -7,7 +7,7 @@ owner: DanielMf31
 links: [{{FR-NNN}}, {{ADR-NNNN}}]
 ---
 
-# Architecture overview — Jardin Conocimiento
+# Architecture overview — Cursos ESIBot
 
 Front page of the architecture. Read this first, then follow the links. Keep it short: this file
 explains how the pieces fit, never how a piece works — that belongs in its component file.

@@ -1,4 +1,4 @@
-# Jardin Conocimiento — rules for agents working in this repository
+# Cursos ESIBot — rules for agents working in this repository
 
 This file is read by every agent that touches this project. It is short on purpose: everything here
 is operative. The reasoning behind these rules lives in the SDS meta-repository, under
@@ -6,9 +6,9 @@ is operative. The reasoning behind these rules lives in the SDS meta-repository,
 
 ## What this project is
 
-{{ONE_LINE_WHAT_THIS_PROJECT_IS}}
+Los cursos abiertos de ESIBot (C, Python, Arduino) publicados con Quartz en esibot-cursos.monters.org; `content/` se sincroniza desde la bóveda (`make sync`) y no se edita a mano.
 
-Slug: `jardin-conocimiento` · Created: 2026-08-01 · Manifest: `sds.project.json`.
+Slug: `cursos-esibot` · Created: 2026-08-01 · Manifest: `sds.project.json`.
 
 The manifest declares the language, the paths and which `make` targets are `real`, `planned` or
 `n/a`. Read it before assuming a command does anything.

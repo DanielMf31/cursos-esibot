@@ -1,4 +1,4 @@
-# Jardin Conocimiento — per-project exceptions to the documentation mirror.
+# Cursos ESIBot — per-project exceptions to the documentation mirror.
 #
 # One glob per line, relative to docs/. Anything matched here stays in the repository and never
 # reaches the vault. The shared rules live in config/mirror.rules.json of the meta-repository;

@@ -10,8 +10,8 @@
     "cannot detect."
   ],
   "sds_version": "1.0",
-  "name": "Jardin Conocimiento",
-  "slug": "jardin-conocimiento",
+  "name": "Cursos ESIBot",
+  "slug": "cursos-esibot",
   "created": "2026-08-01",
   "owner": "DanielMf31",
   "language": "typescript",

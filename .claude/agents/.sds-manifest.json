@@ -2,7 +2,7 @@
   "sds_version": "1.0",
   "generated_at": "2026-08-01T16:35:13.349Z",
   "source": "agents/ of the SDS meta-repository",
-  "project": "jardin-conocimiento",
+  "project": "cursos-esibot",
   "agents": {
     "sds-adr-writer.md": "405e5347c2a9e21ad18f85012942886be74ac9a2f8b306527b75b1332b409198",
     "sds-architect.md": "5b54d7e15100a34e2dfe366c33978afb80e340e69192d2f77f2afb5252c9fdeb",

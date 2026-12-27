@@ -7,7 +7,7 @@ owner: DanielMf31
 links: [{{MN}}]
 ---
 
-# Metrics — Jardin Conocimiento
+# Metrics — Cursos ESIBot
 
 Readable view of `metrics.json`, which is the machine-readable source. Never edit numbers here by
 hand: update the JSON, then regenerate this file. If the two disagree, the JSON wins.

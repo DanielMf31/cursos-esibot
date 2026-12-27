@@ -8,7 +8,7 @@ links: []
 ---
 
 
-# Jardin Conocimiento — documentation
+# Cursos ESIBot — documentation
 
 This tree is the source of truth for everything written about this project. The knowledge vault
 receives a read-only mirror of it; nothing ever flows back from there.

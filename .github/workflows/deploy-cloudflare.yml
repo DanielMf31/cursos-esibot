@@ -59,6 +59,9 @@ jobs:
       # Asegura que el proyecto de Pages existe. `pages deploy` NO lo crea en CI
       # no interactivo (falla con 7003 si no existe); este paso lo crea la primera
       # vez y tolera el "ya existe" en las siguientes.
+      # OJO: el proyecto de Cloudflare Pages se sigue llamando «jardin-conocimiento» aunque el repo se
+      # renombró a cursos-esibot (2026-12-27). Los dominios (esibot-cursos.monters.org) están colgados de
+      # ese proyecto: cambiar aquí el nombre crearía un proyecto nuevo sin dominio. No tocar sin moverlos.
       - name: Ensure the Pages project exists
         continue-on-error: true
         uses: cloudflare/wrangler-action@v3

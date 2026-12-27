@@ -1,4 +1,4 @@
-# Jardin Conocimiento — the command contract (spec/structure_v1.md §5)
+# Cursos ESIBot — the command contract (spec/structure_v1.md §5)
 #
 # Agents invoke `make <target>` and nothing else. They never type `pytest`, `npm test` or `go test`.
 # That indirection is the whole point: changing the test runner must not touch a single agent
@@ -67,7 +67,7 @@ SDS_SYNC   := $(SDS_HOME)/scripts/sync_content.py
 # The slug this repo is registered under in the SDS registry (config/projects.json). `make sync`
 # only does anything if that entry has a `contentSync` block; a project with no authored content in
 # the vault leaves it out and the target is a helpful no-op.
-SYNC_SLUG  ?= jardin-conocimiento
+SYNC_SLUG  ?= cursos-esibot
 
 # ---------------------------------------------------------------------------
 # Targets — the contract. Do not rename, do not delete.
@@ -77,7 +77,7 @@ SYNC_SLUG  ?= jardin-conocimiento
         build run contracts-check verify clean lint-structure sync
 
 help: ## List the targets of the command contract
-	@echo "Jardin Conocimiento — make targets (spec/structure_v1.md §5)"
+	@echo "Cursos ESIBot — make targets (spec/structure_v1.md §5)"
 	@echo
 	@grep -hE '^[a-z][a-z0-9-]*:.*?## ' $(MAKEFILE_LIST) \
 		| sort \

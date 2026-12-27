@@ -8,7 +8,7 @@ links: []
 ---
 
 
-# How-to — Jardin Conocimiento
+# How-to — Cursos ESIBot
 
 Task-shaped recipes. One heading per task, in the imperative, with commands that can be pasted.
 If a recipe needs a paragraph of explanation, that explanation belongs in the architecture

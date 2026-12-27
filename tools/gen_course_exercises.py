@@ -42,7 +42,7 @@ import sys
 import tempfile
 from pathlib import Path
 
-REPO = Path(__file__).resolve().parents[1]          # jardin-conocimiento/
+REPO = Path(__file__).resolve().parents[1]          # cursos-esibot/
 CONTENT = REPO / "content"
 DEFAULT_COURSES = Path(os.environ.get("COURSES_ROOT") or (REPO.parent / "cursos-publicados"))
 
@@ -278,7 +278,7 @@ def to_mirror(md: str, source_rel: str) -> str:
     fm += ("\ntype: espejo\nstatus: espejo\nsource: mirror-generado\n"
            f"mirror: true\nmirror_source: {source_rel}")
     banner = ("<!-- FICHERO GENERADO — NO EDITAR. Fuente de verdad: "
-              f"jardin-conocimiento/{source_rel} (se regenera desde el curso). -->")
+              f"cursos-esibot/{source_rel} (se regenera desde el curso). -->")
     # En el jardin las imagenes van con ruta root-absoluta (Quartz); en la boveda el PNG
     # esta junto a la nota, asi que se deja el nombre suelto para que Obsidian lo resuelva.
     body = re.sub(r"\]\(/[^)]*/([^/)]+\.png)\)", r"](\1)", body)

@@ -8,7 +8,7 @@ links: []
 ---
 
 
-# Onboarding — Jardin Conocimiento
+# Onboarding — Cursos ESIBot
 
 What someone joining this project needs in order to be useful on day one. Keep it to what is
 true today; aspirations belong in the backlog.
